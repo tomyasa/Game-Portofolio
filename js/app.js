@@ -19,6 +19,17 @@ const rich = (text = "") => {
   return parts;
 };
 
+// A video file path, or a YouTube address.
+const videoPlayer = src => {
+  const style = "display:block;width:100%;margin-top:12px";
+  const id = src.match(/(?:youtu\.be\/|youtube\.com\/(?:watch\?v=|shorts\/|embed\/))([\w-]{11})/)?.[1];
+  if (!id) return el("video", { src, controls: true, preload: "metadata", playsInline: true, style });
+  // YouTube refuses to play inside a page opened by double-click, so show a link there.
+  if (location.protocol === "file:") return el("a", { className: "btn", href: src, target: "_blank", rel: "noopener", textContent: "Watch on YouTube" });
+  return el("iframe", { src: `https://www.youtube.com/embed/${id}`, title: "Project video", allow: "fullscreen; encrypted-media; picture-in-picture",
+    referrerPolicy: "strict-origin-when-cross-origin", style: style + ";aspect-ratio:16/9;border:0" });
+};
+
 class Project {
   static art = { game: ["cad", "vessel"], "2d": ["model", "cube"], "3d": ["model", "cube"], shader: ["shader", "wave"] };
   constructor(data) { Object.assign(this, { type: "", tag: "", gallery: [] }, data); }
@@ -50,6 +61,7 @@ class Modal {
     $("modalTitle").textContent = p.title;
     $("modalText").replaceChildren(...rich(p.details || p.description));
     $("modalExtra").replaceChildren(...[
+      ...[].concat(p.video || []).map(videoPlayer),
       ...p.gallery.map(src => el("img", { src, alt: p.title })),
       p.link && el("a", { className: "btn", href: p.link, target: "_blank", rel: "noopener", textContent: "Open link" }),
       p.model && this.viewer.view && el("button", { className: "btn", textContent: "View in 3D", onclick: () => {
@@ -60,7 +72,10 @@ class Modal {
     ].filter(Boolean));
     this.root.classList.add("show");
   }
-  close() { this.root.classList.remove("show"); }
+  close() {
+    this.root.classList.remove("show");
+    $("modalExtra").replaceChildren(); // stops any playing video
+  }
 }
 
 class ModelViewer {

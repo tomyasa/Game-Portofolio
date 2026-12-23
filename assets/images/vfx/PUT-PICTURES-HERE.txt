@@ -1,1 +1,0 @@
-Add cover.jpg here, then in resources.js set: image: "assets/images/vfx/cover.jpg"

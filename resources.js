@@ -261,6 +261,8 @@ window.PORTFOLIO = {
       description: "I Make All of Battle Frozen Dale Area From 1 to 12 Scene In unity Scene formatincluding property terrain and VFX " 
     }
 
+    // shader
+
     ,{ id: "EC2 Shader",
       image: "assets/images/Epic Conquest 2/EC2_Shader (1).png",// e.g. "assets/images/Epic Conquest 2/EC2_City_1.png,"
       gallery: [
@@ -276,6 +278,64 @@ window.PORTFOLIO = {
       title: "Epic Conquest 2 — Shader",
       description: "Almost All Shader environtment and character on Epiconquest 2 done by amplify Shaders, and some Vfx done using Amplify shaders , I Made water shaders river, and Character" 
     }
+
+    ,{ id: "BTC Char Shader",
+      image: "assets/images/Shader/BTC_Sha (1).png",// e.g. "assets/images/Epic Conquest 2/EC2_City_1.png,"
+      gallery: [
+        "assets/images/Shader/BTC_Sha (1).png",
+        "assets/images/Shader/BTC_Sha (2).png",
+        "assets/images/Shader/BTC_Sha (3).png",
+        "assets/images/Shader/BTC_Sha (4).png"],
+
+      details: "All character and Shader i make by myself then i animating by myself my refernces for charcter is genhsin impact and honkai starrails all shader on my games use HLSL as library and .Shader as base",
+      category: "shader", tag: "Technical Art (Shader) · HLSL · UNITY", type: "Technical Art (Shader) · HLSL · UNITY",
+      title: "Private Game Project — Character Shader",
+      description: "All character and Shader i make by myself then i animating by myself my refernces for charcter is genhsin impact and honkai starrails all shader on my games use HLSL as library and .Shader as base" 
+    }
+
+    ,{ id: "BTC VFX Shader",
+      image: "assets/images/VFX/BTC_Vfx (1).png",// e.g. "assets/images/Epic Conquest 2/EC2_City_1.png,
+      gallery: [
+        "assets/images/VFX/BTC_Vfx (1).png",
+        "assets/images/VFX/BTC_Vfx (2).png",
+        "assets/images/VFX/BTC_Vfx (3).png"],
+      video:[
+        "assets/Video/V_1.mp4",
+        "assets/Video/V_2.mp4"
+      ],
+      details: "On My Private game Project I Make My own VFX shader for my ultimate or Special move for all my character",
+      category: "shader", tag: "Technical Art (Shader) · HLSL · UNITY", type: "Technical Art (Shader) · HLSL · UNITY",
+      title: "Private Game Project — VFX Shader",
+      description: "On My Private game Project I Make My own VFX shader for my ultimate or Special move for all my character" 
+    }
+
+
+
+
+    // Game Regioin ///////
+    ,{ id: "Private game Project",
+      image: "assets/images/BTC/BTC_Game (10).png", // e.g. "assets/images/combat/cover.jpg"
+      gallery: [
+        "assets/images/BTC/BTC_Game (9).png",
+        "assets/images/BTC/BTC_Game (13).png",
+        "assets/images/BTC/BTC_Game (14).png",
+        "assets/images/BTC/BTC_Game (17).png",
+        "assets/images/BTC/BTC_Game (13).png",
+        "assets/images/BTC/BTC_Game (7).png",
+        "assets/images/BTC/BTC_Game (16).png"
+
+      ],
+      video:[
+        "assets/Video/V_3.mp4",
+        "assets/Video/V_4.mp4"
+      ],
+
+      details: "Combining Card Roguelikes with Turnbased 3D JRPG which make anew Fresh gameplay mechanics with many Challenges like upgrading cards, Crafting Cards, Unique Playstyle My Games Aim player who tired with monotonous gameplay mechanic \n Home Pages Websites : www.kuregames.com",
+      category: "game", tag: "GAME", type: "Game Portofolio",
+      title: "Private game Project",
+      description: "Combining Card Roguelikes with Turnbased 3D JRPG which make anew Fresh gameplay mechanics with many Challenges like upgrading cards, Crafting Cards, Unique Playstyle My Games Aim player who tired with monotonous gameplay mechanic" 
+    }
+
     ,{ id: "Game Knight And Magic Bean",
       image: "assets/images/Epic Conquest 2/Game_KnightB (1).png", // e.g. "assets/images/combat/cover.jpg"
       gallery: ["assets/images/Epic Conquest 2/Game_KnightB (2).png","assets/images/Epic Conquest 2/Game_KnightB (1).png"],
