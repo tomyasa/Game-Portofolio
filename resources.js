@@ -330,7 +330,7 @@ window.PORTFOLIO = {
         "assets/Video/V_4.mp4"
       ],
 
-      details: "Combining Card Roguelikes with Turnbased 3D JRPG which make anew Fresh gameplay mechanics with many Challenges like upgrading cards, Crafting Cards, Unique Playstyle My Games Aim player who tired with monotonous gameplay mechanic \n Home Pages Websites : www.kuregames.com",
+      details: "Combining Card Roguelikes with Turnbased 3D JRPG which make anew Fresh gameplay mechanics with many Challenges like upgrading cards, Crafting Cards, Unique Playstyle My Games Aim player who tired with monotonous gameplay mechanic \n Home Pages Websites :  https://www.kuregames.com",
       category: "game", tag: "GAME", type: "Game Portofolio",
       title: "Private game Project",
       description: "Combining Card Roguelikes with Turnbased 3D JRPG which make anew Fresh gameplay mechanics with many Challenges like upgrading cards, Crafting Cards, Unique Playstyle My Games Aim player who tired with monotonous gameplay mechanic" 
