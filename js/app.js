@@ -52,7 +52,7 @@ class Modal {
     $("modalExtra").replaceChildren(...[
       ...p.gallery.map(src => el("img", { src, alt: p.title })),
       p.link && el("a", { className: "btn", href: p.link, target: "_blank", rel: "noopener", textContent: "Open link" }),
-      p.model && el("button", { className: "btn", textContent: "View in 3D", onclick: () => {
+      p.model && this.viewer.view && el("button", { className: "btn", textContent: "View in 3D", onclick: () => {
         this.close();
         this.viewer.load(p.model, p.title);
         $("viewer").scrollIntoView({ behavior: "smooth" });
@@ -67,6 +67,7 @@ class ModelViewer {
   constructor() {
     this.view = $("modelViewer");
     this.status = $("modelStatus");
+    if (!this.view) return; // the 3D viewer section is optional
     this.view.addEventListener("load", () => this.status.textContent = `LOADED · ${this.name}`);
     this.view.addEventListener("error", () => this.status.textContent = "COULD NOT LOAD · TRY A SINGLE .GLB FILE");
     $("modelFile").onchange = e => {
