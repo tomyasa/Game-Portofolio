@@ -35,7 +35,7 @@ window.PORTFOLIO = {
       gallery: ["assets/images/Epic Conquest 2/EC2_KH_1.png","assets/images/Epic Conquest 2/EC2_KH_2.png"],
       details: "I Make Knight hall Located on front section of capital central all knight on capital city come that place to get the job, I Make All of object interior and sun shaft shader on window, Vegetation, and low water shader for fountain \n Sketchfab : https://sketchfab.com/tomy_asa \n Epic Conquest 2 : https://play.google.com/store/apps/details?id=com.GacoGames.EC2&hl=en_US",
       category: "3d", tag: "3D Environtment game · UNITY", type: "3D Environtment game · UNITY",
-      title: "Epic Conquest 2 — Central Park",
+      title: "Epic Conquest 2 — Knight hall",
       description: "I Make Knight hall Located on front section of capital central all knight on capital city come that place to get the job, I Make All of object interior and sun shaft shader on window" }
 
       ,{ id: "EC2 Envi OutSkirt",
@@ -43,7 +43,7 @@ window.PORTFOLIO = {
       gallery: ["assets/images/Epic Conquest 2/EC2_Out_1.png","assets/images/Epic Conquest 2/EC2_Out_1.png","assets/images/Epic Conquest 2/EC2_Out_3.png"],
       details: "I Make Outskirt is outer of capital city, i Make all of terrain and 3d building house and make water shader \n Sketchfab : https://sketchfab.com/tomy_asa \n Epic Conquest 2 : https://play.google.com/store/apps/details?id=com.GacoGames.EC2&hl=en_US",
       category: "3d", tag: "3D Environtment game · UNITY", type: "3D Environtment game · UNITY",
-      title: "Epic Conquest 2 — Central Park",
+      title: "Epic Conquest 2 — OutSkirt",
       description: "I Make Outskirt is outer of capital city, i Make all of terrain and 3d building house and make water shader" }
 
       ,{ id: "EC2 Envi Battle Plains Cave Entrance",
