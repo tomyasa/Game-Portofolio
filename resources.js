@@ -280,7 +280,7 @@ window.PORTFOLIO = {
       image: "assets/images/Epic Conquest 2/Game_KnightB (1).png", // e.g. "assets/images/combat/cover.jpg"
       gallery: ["assets/images/Epic Conquest 2/Game_KnightB (2).png","assets/images/Epic Conquest 2/Game_KnightB (1).png"],
       details: "Make For Game Jams \n itchio : https://rajacookies.itch.io/knight-and-magic-bean",
-      category: "game", tag: "GAME SYSTEMS", type: "Game Portofolio",
+      category: "game", tag: "GAME", type: "Game Portofolio",
       title: "Game Knight And Magic Bean",
       description: "Making For Game Jams" 
     }
@@ -289,9 +289,9 @@ window.PORTFOLIO = {
       image: "assets/images/Epic Conquest 2/Game_ShipD (2).png", // e.g. "assets/images/combat/cover.jpg"
       gallery: ["assets/images/Epic Conquest 2/Game_ShipD (1).png","assets/images/Epic Conquest 2/Game_ShipD (2).png"],
       details: "Make For Game Jams \n itchio : https://rajacookies.itch.io/ship-defence",
-      category: "game", tag: "GAME SYSTEMS", type: "Game Portofolio",
-      title: "Game Knight And Magic Bean",
-      description: "Ship Defences" 
+      category: "game", tag: "GAME", type: "Game Portofolio",
+      title: "Ship Defences",
+      description: "Making For Game Jams" 
     }
       
       /*,
