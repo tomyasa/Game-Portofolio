@@ -1,0 +1,1 @@
+Add cover.jpg here, then in resources.js set: image: "assets/images/characters3d/cover.jpg"
